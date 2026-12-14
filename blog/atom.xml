@@ -2,12 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://aa10200809-svg.github.io/blog</id>
     <title>Ting Blog</title>
-    <updated>2026-12-13T00:00:00.000Z</updated>
+    <updated>2026-12-14T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://aa10200809-svg.github.io/blog"/>
     <subtitle>關於音樂、生活與技術的隨筆</subtitle>
     <icon>https://aa10200809-svg.github.io/img/logo2.png</icon>
     <rights>Copyright © 2026 林筠庭</rights>
+    <entry>
+        <title type="html"><![CDATA[12/14]]></title>
+        <id>https://aa10200809-svg.github.io/blog/my-blog-12/14</id>
+        <link href="https://aa10200809-svg.github.io/blog/my-blog-12/14"/>
+        <updated>2026-12-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[12/14]]></summary>
+        <content type="html"><![CDATA[<p>很煩，好糟糕所有的一切</p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[12/13]]></title>
         <id>https://aa10200809-svg.github.io/blog/my-blog-12/13</id>
@@ -432,19 +440,5 @@
 <p><strong>第2首樂器圖</strong>：
 <img decoding="async" loading="lazy" alt="圖片說明" src="https://aa10200809-svg.github.io/assets/images/perc3-fa5b68e402a12fc768130f7f6af52170.png" width="2732" height="1660" class="img_ev3q"></p>
 <p><a href="https://www.hc.edu.tw/language_art/doc/20261028084008_1115%E9%9F%B3%E6%A8%82%E6%AF%94%E8%B3%BD%E9%A0%98%E9%9A%8A%E6%9C%83%E8%AD%B0%E7%B0%A1%E5%A0%B1(1027%E7%89%88).pdf" target="_blank" rel="noopener noreferrer" class="">資料</a></p>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[新頁面]]></title>
-        <id>https://aa10200809-svg.github.io/blog/my-blog-11/21</id>
-        <link href="https://aa10200809-svg.github.io/blog/my-blog-11/21"/>
-        <updated>2026-11-21T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[新頁面]]></summary>
-        <content type="html"><![CDATA[<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="語錄">語錄<a href="https://aa10200809-svg.github.io/blog/my-blog-11/21#%E8%AA%9E%E9%8C%84" class="hash-link" aria-label="語錄的直接連結" title="語錄的直接連結" translate="no">​</a></h2>
-<p>頁面更新好了！<a class="" href="https://aa10200809-svg.github.io/docs/%E8%AA%9E%E9%8C%84">這裡點一下</a></p>
-<p>這些句子都是網路上或現實聽到的，然後有感觸就隨手紀錄在備忘錄上，現在回頭看這些話，會想起一些事，畢竟一定是經歷什麼，才會對這些句子有感覺的</p>
-<p>簡單區分寫的時間：<br>
-1-29 是國中寫的，當時還記錄在舊手機上（三星S9+），接著29以後是上高中寫的</p>
-<p>頁面可以抽隨機句子，不過還有點陽春，因為最近比較忙，剛剛在台北聽王羽佳音樂會，差點趕不上高鐵，這之後再說，但有時間我會繼續更新，優化介面的</p>
-<p>好了，現在在高鐵上打這個文章，再兩站就到了，先白白啦</p>]]></content>
     </entry>
 </feed>
