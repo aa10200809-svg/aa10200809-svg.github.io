@@ -2,12 +2,21 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://aa10200809-svg.github.io/blog</id>
     <title>Ting Blog</title>
-    <updated>2026-12-18T00:00:00.000Z</updated>
+    <updated>2026-12-20T00:00:00.000Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://aa10200809-svg.github.io/blog"/>
     <subtitle>關於音樂、生活與技術的隨筆</subtitle>
     <icon>https://aa10200809-svg.github.io/img/logo2.png</icon>
     <rights>Copyright © 2026 林筠庭</rights>
+    <entry>
+        <title type="html"><![CDATA[12/20]]></title>
+        <id>https://aa10200809-svg.github.io/blog/my-blog-12/20</id>
+        <link href="https://aa10200809-svg.github.io/blog/my-blog-12/20"/>
+        <updated>2026-12-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[12/20]]></summary>
+        <content type="html"><![CDATA[<p>好想吐，先睡覺了，然後如果有興趣，可以聽一下我彈的鋼琴，謝謝</p>
+<p><a href="https://www.youtube.com/watch?v=KL22XWEDCp8" target="_blank" rel="noopener noreferrer" class="">點一下</a></p>]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[生病]]></title>
         <id>https://aa10200809-svg.github.io/blog/my-blog-12/18</id>
@@ -25,7 +34,7 @@
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="搭車">搭車<a href="https://aa10200809-svg.github.io/blog/my-blog-12/18#%E6%90%AD%E8%BB%8A" class="hash-link" aria-label="搭車的直接連結" title="搭車的直接連結" translate="no">​</a></h3>
 <p>本來想說用19:00多的高鐵票，去搭17:39的自由座，結果工作人員說不行，所幸就把票給退了，重買一張自由座，當時買票排到我已經17:37，以為來不及，但還是拼了老命，直線衝上手扶梯，在最後一刻擠進去，我覺得我快吐了</p>
 <h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="北車">北車<a href="https://aa10200809-svg.github.io/blog/my-blog-12/18#%E5%8C%97%E8%BB%8A" class="hash-link" aria-label="北車的直接連結" title="北車的直接連結" translate="no">​</a></h3>
-<p>本來想買點什麼當晚餐，話說今天都沒吃東西欸？）早餐從沒吃過，中午在上鋼琴課，但看北車的食物完全沒胃口，所以最終什麼也沒買，倒是經過鋼琴，發現沒人彈，就上去彈幾首五月天，差點錯過火車</p>
+<p>想買點什麼當晚餐，話說今天都沒吃東西欸？）早餐從沒吃過，中午在上鋼琴課，但看北車的食物完全沒胃口，所以最終什麼也沒買，倒是經過鋼琴，發現沒人彈，就上去彈幾首五月天，差點錯過火車</p>
 <p>先這樣，我睡一下，大家保重，我們班流感生病已經淪陷，希望各位身體平安健康</p>
 <small> 2026/12/18 19:09</small>]]></content>
     </entry>
@@ -383,33 +392,5 @@
 <p>開會，開到差點趕不上火車，17.結束衝到火車站</p>
 <p>然後現在在高鐵打文章，太忙了好多事要做，到現在只吃一包洋芋片，和剛買的麵包，等等去北車買麥當當或便當好了</p>
 <p>好累啊...</p>]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[竹中怎麼了？]]></title>
-        <id>https://aa10200809-svg.github.io/blog/my-blog-11/26</id>
-        <link href="https://aa10200809-svg.github.io/blog/my-blog-11/26"/>
-        <updated>2026-11-26T00:00:00.000Z</updated>
-        <summary type="html"><![CDATA[竹中怎麼了？]]></summary>
-        <content type="html"><![CDATA[<p>自習課想去大間教室練琴，被拒絕，琴管把教室鎖起來</p>
-<br>
-<br>
-<p>？</p>
-<br>
-<br>
-<p>現在連教室都不能用了是嗎？那我來學校幹嘛？</p>
-<br>
-<p>只是想好好彈琴欸又不是談情</p>
-<br>
-<br>
-<p>學校資源都不能用<br>有哪間學校會把教室封起來？然後說怕學生用壞裡面東西，所以都不准進去</p>
-<br>
-<p>對不起啊！我只是學生，無法懂組長顧慮的點，但很多老師也都覺得是組長有問題</p>
-<p>先這樣吧，不知道竹中現在是怎樣，我感覺我被列入黑名單了，因為我常出入大間教室，然後都很跩</p>
-<br>
-<br>
-<br>
-<br>
-<br>
-<p>累了</p>]]></content>
     </entry>
 </feed>
