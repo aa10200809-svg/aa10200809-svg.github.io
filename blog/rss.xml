@@ -4,11 +4,23 @@
         <title>Ting Blog</title>
         <link>https://aa10200809-svg.github.io/blog</link>
         <description>關於音樂、生活與技術的隨筆</description>
-        <lastBuildDate>Tue, 29 Dec 2026 00:00:00 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 00:00:00 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-Hant</language>
         <copyright>Copyright © 2026 林筠庭</copyright>
+        <item>
+            <title><![CDATA[開心]]></title>
+            <link>https://aa10200809-svg.github.io/blog/my-blog-12/30</link>
+            <guid>https://aa10200809-svg.github.io/blog/my-blog-12/30</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[開心]]></description>
+            <content:encoded><![CDATA[<p>12/30<br>
+<!-- -->忙死了，室內樂三節很開心，剛好在同學去印譜時，趁機打了獨奏曲給老師聽，老師說要回去好好看譜，把節奏打清楚。伴奏彈得還行，在想翻譜要找誰，因為這很重要，但這能自己找嗎？不知道考試時別組同學在哪裡。中午上鋼琴課，很開心在大間打擊教室上，老師說彈的不錯，總之蠻順利的，後來討論考大學和考試比賽要彈什麼，才發覺啊！<strong>其實比賽還有一年啊</strong>… 不必這麼著急壓力那麼大
+好了，現在是下午第一節課13:32 聽說等等要上大師班，我先睡一下</p>
+<p>我又回來了，現在在宿舍休息，下午聽科音講座，放學打擊重奏上課，意外蠻順利的，希望越來越好</p>
+<p>大家加油啊...</p>]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[12/29]]></title>
             <link>https://aa10200809-svg.github.io/blog/my-blog-12/29</link>
@@ -349,19 +361,6 @@
 <p>最後順帶一提，這次學科期中考試，久違的回歸 <strong>前三名</strong>！！</p>
 <p>嗯就這樣，繼續加油</p>
 <small>2026/12/2 pm 11:30</small>]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[祝比賽順利]]></title>
-            <link>https://aa10200809-svg.github.io/blog/my-blog-12/1</link>
-            <guid>https://aa10200809-svg.github.io/blog/my-blog-12/1</guid>
-            <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[祝比賽順利]]></description>
-            <content:encoded><![CDATA[<br>
-<br>
-<p>目前有點累，我先整理東西，等同學洗完澡，然後再看一下譜，就上床睡覺</p>
-<p>想音樂就好，沒事的，明天會是好天氣</p>
-<p>記得要打出自己內心的音樂啊，絕對不要亂想別的事情<br>這次要成功，這次會成功，我相信</p>
-<small>2026/12/1 pm 10:08</small>]]></content:encoded>
         </item>
     </channel>
 </rss>
